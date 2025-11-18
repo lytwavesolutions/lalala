@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>la la la! | store & magazine</title>
+    <meta name="description" content="Discover La La La Clothing, a South African designer line born from a fashion editorial magazine, emphasizing natural methods and conservation in high-fashion design.">
+    <meta name="keywords" content="South African fashion, designer clothing, La La La Clothing, fashion editorial, natural methods, conservation, Aileron font, parallax scrolling">
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <header class="section header" id="header" style="background-image: url('https://res.cloudinary.com/dg2udfm5l/image/upload/v1763493266/section2_vvgzqu.jpg');" data-speed="0.5">
+        <div class="content">
+            <h1 class="main-title">la la la!</h1>
+
+            <p class="slogan">
+                    est. 2015 
+            </p>
+
+            <div class="news-flash">
+                <a href="#magazine-updates">
+                     la la la fashion|magazine: a lytewave solutions placeholder site 
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section" id="section-one" style="background-image: url('https://res.cloudinary.com/dg2udfm5l/image/upload/v1763493261/section1_bv2wpc.jpg');" data-speed="0.8">
+        <div class="content story-content">
+            <h2 class="section-title">Our Genesis: From Editorial to Ethical Line</h2>
+            <p>
+                Born from a shared vision, two dynamic South African creatives, driven by the rich tapestry of their homeland, first teamed up to launch an innovative fashion editorial magazine. This platform became their laboratory, exploring how art and sustainable practices intersect. Their deep appreciation for natural methods and the conservation tactics employed by local artisans and designers soon became the defining ethos for their next ambitious venture: La La La Clothing. Every thread tells a story of collaboration, respect for the earth, and an enduring commitment to African design excellence.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" id="section-two" style="background-image: url('https://res.cloudinary.com/dg2udfm5l/image/upload/v1763493266/section2_vvgzqu.jpg');" data-speed="0.6">
+        <div class="content portal-content">
+            <div class="portal-description">
+                <h2 class="section-title">The Collection</h2>
+                <p>
+                    Step through the portal into a realm where high-fashion meets high-conscience. Our designs are a curated symphony of texture and form, ethically sourced and inspired by the vibrant, untamed spirit of Southern Africa. Discover pieces crafted for the future, built to be timeless.
+                </p>
+            </div>
+            <a href="catalogue.html" target="_blank" class="flash-button catalogue-button">
+                Our Designs
+            </a>
+        </div>
+    </section>
+
+    <section class="section" id="section-three" style="background-image: url('https://res.cloudinary.com/dg2udfm5l/image/upload/v1763493263/section3_xhr09g.jpg');" data-speed="0.7">
+        <div class="content portal-content">
+            <div class="portal-description">
+                <h2 class="section-title">The Editorial Magazine</h2>
+                <p>
+                    The heart of La La La. Explore our roots in visual storytelling. The magazine features cutting-edge editorials, interviews with conservationist creatives, and deep dives into the sustainable practices that shape our world.
+                </p>
+                <br><br>
+            </div>
+            <a href="magazine.html" target="_blank" class="flash-button magazine-button">
+                Fashion Magazine
+            </a>
+        </div>
+    </section>
+
+    <section class="section" id="section-four" style="background-image: url('https://res.cloudinary.com/dg2udfm5l/image/upload/v1763493266/section4_tf8ira.jpg');" data-speed="0.5">
+        <div class="content contact-follow-content">
+
+            <div class="contact-box">
+                <button id="contact-toggle" class="flash-button contact-button">Contact Us</button>
+                <form id="contact-form" class="hidden">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="company">Company (Optional):</label>
+                    <input type="text" id="company" name="company">
+
+                    <label for="contact">Contact:</label>
+                    <input type="text" id="contact" name="contact" required>
+
+                    <label for="message">Brief Message:</label>
+                    <textarea id="message" name="message" rows="3" required></textarea>
+
+                    <button type="submit" class="flash-button submit-button">Send Request</button>
+                </form>
+            </div>
+
+            <div class="follow-box">
+                <div class="social-links">
+                    <button class="flash-button follow-button">Follow Us</button>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/lalalacreatives" target="_blank" title="@lalalacreatives"> Instagram</a>
+                        <a href="https://www.twitter.com/lalalafashionza" target="_blank" title="@lalalafashionza"> X (Twitter)</a>
+                        <a href="https://www.facebook.com/lalaladesignsza" target="_blank" title="La La La Designs ZA"> Facebook</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer" style="background-image: url('https://res.cloudinary.com/dg2udfm5l/image/upload/v1763493264/contactfooter_yaxbrx.jpg');">
+        <div class="content footer-content">
+            <h3 class="footer-title">Connect With Us</h3>
+            <p>
+                Email: <a href="mailto:info@lalalaclothing.co.za">info@lalalaclothing.co.za</a><br>
+                Press: <a href="mailto:press@lalalaclothing.co.za">press@lalalaclothing.co.za</a><br>
+                Based in: Johannesburg, South Africa
+            </p>
+            <p class="rights-reserved">
+                &copy; <span id="current-year"></span> La La La Clothing. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Footer Year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 2. Contact Form Toggle
+            const contactToggle = document.getElementById('contact-toggle');
+            const contactForm = document.getElementById('contact-form');
+            contactToggle.addEventListener('click', () => {
+                contactForm.classList.toggle('hidden');
+                contactToggle.style.opacity = contactForm.classList.contains('hidden') ? '1' : '0'; // Hide button when form is open
+            });
+
+            // 3. Custom Parallax Effect
+            // This is the custom script to achieve the "moves down when you scroll up and up when you scroll down" effect.
+            // It applies a negative transform based on the scroll position.
+            const sections = document.querySelectorAll('.section');
+
+            function parallax() {
+                sections.forEach(section => {
+                    const rect = section.getBoundingClientRect();
+                    // Check if the section is in the viewport (or slightly outside)
+                    if (rect.top <= window.innerHeight && rect.bottom >= 0) {
+                        const speed = parseFloat(section.getAttribute('data-speed'));
+                        // Calculate offset relative to viewport center
+                        const offset = (rect.top + rect.height / 2 - window.innerHeight / 2) * speed * -1;
+                        
+                        // Apply the negative transform to the background element
+                        // The background itself is part of the .section element, so we transform the entire section's background position
+                        section.style.backgroundPositionY = `${offset}px`;
+                    }
+                });
+            }
+
+            // Initial call and attach event listeners
+            parallax();
+            window.addEventListener('scroll', parallax);
+            window.addEventListener('resize', parallax);
+        });
+    </script>
+
+</body>
+</html>
